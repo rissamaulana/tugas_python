@@ -1,2 +1,1 @@
-# tugas_python
-tugas python rissa
+Rissa Maulana Kristiawan
